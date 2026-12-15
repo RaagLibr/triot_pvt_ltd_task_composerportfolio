@@ -2,6 +2,16 @@
 
 https://raaglibr.github.io/triot_pvt_ltd_task_composerportfolio/
 
+### Composer Portfolio Website
+Developed a responsive portfolio website for a music composer to showcase their musical work, compositions, professional profile, and creative projects. Designed an attractive and user-friendly interface using HTML, CSS, JavaScript, React.js, and Bootstrap, ensuring a smooth browsing experience across different devices.
+
+**Key Highlights:**
+- Developed a responsive and visually appealing user interface.
+- Showcased composer profile, musical compositions, and creative work.
+- Implemented reusable React components.
+- Used Bootstrap for responsive layouts and styling.
+- Focused on clean design, usability, and cross-device compatibility.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
