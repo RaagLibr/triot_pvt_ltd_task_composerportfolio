@@ -118,7 +118,11 @@ function App() {
           
         <section className="section1" id="am">
           <div className="mypic">
-            <img src="/images/sec1.png" data-aos="fade-up" alt="About Me" />
+           <img
+            src={`${import.meta.env.BASE_URL}images/sec1.png`}
+            data-aos="fade-up"
+            alt="About Me"
+            />
           </div>
           <div className="aboutme" data-aos="fade-up">
             <h3>Hi, I'M Paul Lapkin and Experience Crafter from CANADA.</h3>
@@ -223,13 +227,16 @@ function App() {
               It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
             </p>
             <br />
-            <img src="/images/signature.png" style={{ height: '10em', transform: 'rotate(-20deg)' }} data-aos="fade-up" alt="Signature" />
+              R.yadav
             <h5>Raag S.S. Yadav.</h5>
             <h6>Creative Designs</h6> 
           </div>
           
           <div className="mypic" data-aos="fade-up">
-            <img src="/images/sec3.jpg" alt="Feedback" />
+           <img
+  src={`${import.meta.env.BASE_URL}images/sec3.jpg`}
+  alt="Feedback"
+/>
           </div>
         </section>
 
