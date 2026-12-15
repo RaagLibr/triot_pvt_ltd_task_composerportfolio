@@ -101,7 +101,11 @@ function App() {
               </nav>
 
               <span id="heading">
-                <img src="/images/heading.png" data-aos="fade-up" alt="Heading" />
+               <img
+  src={`${import.meta.env.BASE_URL}images/heading.png`}
+  data-aos="fade-up"
+  alt="Heading"
+/>
                 <br /> #music   #user   experience   #Creative Direction
               </span>
             </div>
